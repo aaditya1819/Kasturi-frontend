@@ -17,7 +17,7 @@ const LatestColection = () => {
         <div className='text-center py-8 text-3xl'>
             <Title text1={'LATEST'} text2={'COLLECTIONS'}/>
             <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-600'>
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quod, repellat voluptatem minima perferendis odit quasi fugit? 
+               Discover my latest collection — a reflection of fresh ideas, evolving creativity, and soulful expressions brought to life through art.
             </p>
 
         </div>

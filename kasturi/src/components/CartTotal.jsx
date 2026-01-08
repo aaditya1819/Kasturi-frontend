@@ -24,7 +24,10 @@ const CartTotal = () => {
             <hr />
             <div className='flex justify-between'>
                 <p>Shipping Fee</p>
-                <p>{currency} {delivery_fee}.00</p>
+                {/* <p>{currency} {delivery_fee}.00</p> */}
+                <p className='text-gray-500 text-sm'>
+            Will be shown after order confirmation
+                 </p>
 
             </div>
             <hr />

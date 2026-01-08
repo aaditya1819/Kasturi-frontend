@@ -13,7 +13,8 @@ const OurPolicy = () => {
         <div >
             <img src={assets.quality_icon} className='w-12 m-auto mb-5' alt="" />
             <p className='font-semibold '>Authentic & Original Craftwork</p>
-            <p className='text-gray-400 '>Every item is uniquely handcrafted—not mass-produced—ensuring originality and true artisan quality.</p>
+            <p className='text-gray-400 '>Thoughtfully Designed Creations
+Each artwork is carefully designed with creativity and consistency, resulting in refined and timeless artworks.</p>
 
         </div>
         <div >

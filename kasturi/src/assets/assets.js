@@ -15,6 +15,7 @@ import bin_icon from './bin_icon.png'
 import stripe_icon from './stripe_icon.png'
 import razorpay_logo from './razorpay_logo.png'
 import contact_img from './contact_img.png'
+import about_us from './about_us.jpeg'
 
 
 
@@ -35,7 +36,8 @@ export const assets = {
   bin_icon,
   stripe_icon,
   razorpay_logo,
-  contact_img
+  contact_img,
+  about_us
   
 
 

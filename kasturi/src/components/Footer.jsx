@@ -1,5 +1,7 @@
 import React from 'react'
 import { assets } from '../assets/assets'
+import { FaInstagram, FaYoutube, FaFacebook } from "react-icons/fa";
+
 const Footer = () => {
   return (
     <div>
@@ -21,13 +23,36 @@ const Footer = () => {
 </div>
 
     <div>
-        <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
-        <ul className='flex flex-col gap-1 text-gray-600'>
-            <li>+919156175534</li>
-            <li>vaishalimahajandhanwate@gmail.com</li>
-        </ul>
+  <p className="text-xl font-medium mb-5">GET IN TOUCH</p>
 
-    </div>
+  <ul className="flex flex-col gap-2 text-gray-700">
+    <li className="flex items-center gap-2">
+      +91 9156175534
+    </li>
+
+    <li className="flex items-center gap-2">
+      vaishalimahajandhanwate@gmail.com
+    </li>
+
+    {/* Instagram */}
+    <li className="flex items-center gap-2 text-black">
+      <FaInstagram className="text-lg" />
+      <span>KasturiGrace</span>
+    </li>
+
+    {/* YouTube */}
+    <li className="flex items-center gap-2 text-black">
+      <FaYoutube className="text-lg" />
+      <span>KasturiGrace</span>
+    </li>
+
+    {/* Facebook */}
+    <li className="flex items-center gap-2 text-black">
+      <FaFacebook className="text-lg" />
+      <span>KasturiGrace</span>
+    </li>
+  </ul>
+</div>
 
       </div>
       <div>

@@ -190,7 +190,7 @@ const PlaceOrder = () => {
 
  
         </div>
-         <input  required onChange={onChangeHandler} name='phone' value={formData.phone} className='border border-gray-300 rounded py-1.5 px-3.5 w-full' placeholder='Phone' type="number" />
+         <input  required onChange={onChangeHandler} name='phone' value={formData.phone} className='border border-gray-300 rounded py-1.5 px-3.5 w-full' placeholder='WhatsApp phone number' type="number" />
 
       </div>
       {/* -----------------------------------Right Sise----------------- */}
@@ -199,19 +199,40 @@ const PlaceOrder = () => {
           <CartTotal/>
 
         </div>
-        <div className='mt-12'>
+        <div className="mt-12 w-full max-w-full sm:max-w-[360px]">
           <Title text1={'PAYMENT'} text2={'METHOD'}/>
           {/* ----------------pyament methods selection------------------ */}
           <div className='flex gap-3 flex-col lg:flex-row '>
             {/* COD */}
-  <div
-    onClick={() => setMethod('cod')}
-    className='flex items-center gap-3 border p-2 px-3 cursor-pointer'
-  >
-    <p className={`min-w-3.5 h-3.5 border rounded-full ${method === 'cod' ? 'bg-green-400' : ''}`}></p>
-    <span className="text-sm font-medium">Cash on Delivery</span>
+  {/* <div
+  onClick={() => setMethod('cod')}
+  className="flex items-center gap-3 border p-3 px-4 cursor-pointer"
+>
+  <p
+    className={`min-w-3.5 h-3.5 border rounded-full ${
+      method === 'cod' ? 'bg-green-400' : ''
+    }`}
+  ></p>
+
+  <span className="text-sm font-medium">
+    Pay After Confirmation
+  </span>
+</div> */}
+<div className="w-full border p-4 sm:p-5 text-sm text-gray-600 leading-relaxed">
+    <p className="font-medium text-black mb-2">
+      How this order works
+    </p>
+
+    <ul className="list-disc ml-5 space-y-1">
+      <li>Your order request is sent to our admin panel</li>
+      <li>We contact you to confirm final price</li>
+      <li>Delivery charges are discussed personally</li>
+      <li>Payment is collected after confirmation</li>
+    </ul>
   </div>
-            <div onClick={()=>setMethod('stripe')} className='flex items-center gap-3 border p-2 px-3 cursor-pointer'>
+
+
+            {/* <div onClick={()=>setMethod('stripe')} className='flex items-center gap-3 border p-2 px-3 cursor-pointer'>
               <p className={`min-w-3.5 h-3.5 border rounded-full ${method === 'stripe' ? 'bg-green-400 ' : ''}`}></p>
               <img className='h-5 mx-4 ' src={assets.stripe_icon} alt="" />
 
@@ -220,7 +241,7 @@ const PlaceOrder = () => {
               <p className={`min-w-3.5 h-3.5 border rounded-full ${method === 'razorpay' ? 'bg-green-400 ' : ''} `}></p>
               <img className='h-5 mx-4 ' src={assets.razorpay_logo} alt="" />
 
-            </div>
+            </div> */}
            
             
             
@@ -228,7 +249,7 @@ const PlaceOrder = () => {
           </div>
 
           <div className='w-full text-end mt-8'>
-            <button type='submit'  className='bg-black text-white px-16 py-3 text-sm cursor-pointer'>PLACE ORDER</button>
+            <button type='submit'  className='bg-black text-white px-16 py-3 text-sm cursor-pointer hover:bg-gray-900 transition'> REQUEST ORDER</button>
 
           </div>
 
